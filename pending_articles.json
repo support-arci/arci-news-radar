@@ -1,366 +1,636 @@
 [
   {
     "rowIndex": 2,
-    "title": "‘Archaic’ spending limitations compound Arizona’s college financial struggles",
-    "url": "https://www.opencampus.org/2026/11/23/archaic-spending-limitations-compound-arizonas-college-financial-struggles/"
+    "title": "What College Students Really Experience Today: A Deep Dive",
+    "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience"
+  },
+  {
+    "rowIndex": 3,
+    "title": "Why Overworked University Faculty Are Turning to Artificial Intelligence",
+    "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
+  },
+  {
+    "rowIndex": 4,
+    "title": "Controversial Law Professor Reinstated Following Comments on Israel Conflict",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/law-prof-who-called-war-israel-returns-teaching"
   },
   {
     "rowIndex": 5,
-    "title": "After SFFA, Universities Must Explain What Changed and Why",
-    "url": "https://www.theeduledger.com/opinion/article/16542381/after-sffa-universities-must-explain-what-changed-and-why"
+    "title": "UC Riverside and Higher Ed Pioneers Recognized at First EDU Ledger IMPACT Awards",
+    "url": "https://www.theeduledger.com/awards-honors/article/16579792/pumariega-allison-uc-riverside-take-top-honors-in-inaugural-edu-ledger-impact-awards"
   },
   {
     "rowIndex": 6,
-    "title": "Karen Davis O’Hara",
-    "url": "https://www.theeduledger.com/on-the-move/article/16424295/karen-davis-ohara"
+    "title": "Financial Crisis Ahead? OfS Warns of Growing Risks in Higher Education",
+    "url": "https://wonkhe.com/blogs/ofs-sees-risks-to-sector-financial-stability"
   },
   {
-    "rowIndex": 8,
-    "title": "Week in review: Greek life under heavy scrutiny",
-    "url": "https://www.highereddive.com/news/week-in-review-greek-life-under-heavy-scrutiny/875413/"
+    "rowIndex": 7,
+    "title": "Disability Rights in Higher Education: How Expectation Meets Reality",
+    "url": "https://wonkhe.com/blogs/what-happens-when-the-statement-of-expectations-on-disability-meets-reality"
+  },
+  {
+    "rowIndex": 9,
+    "title": "GAO Warning: How Education Department Cuts Threaten Critical Research",
+    "url": "https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/"
+  },
+  {
+    "rowIndex": 10,
+    "title": "Mansfield Closure Sparks Controversy: Staff and Students Fight Back",
+    "url": "https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/"
+  },
+  {
+    "rowIndex": 11,
+    "title": "Why S&P Maintains a Bleak 2027 Financial Outlook for Nonprofit Colleges",
+    "url": "https://www.highereddive.com/news/sp-keeps-negative-outlook-for-nonprofit-colleges-in-2027/876219/"
+  },
+  {
+    "rowIndex": 12,
+    "title": "Building El Paso's Defense Workforce: ARC Aerospace and Western Tech Partnership",
+    "url": "https://www.opencampus.org/2026/12/02/arc-aerospace-western-tech-partner-to-train-el-paso-workers-for-defense-jobs/"
+  },
+  {
+    "rowIndex": 13,
+    "title": "How California’s Black-Serving Colleges Are Turning Diversity Promises Into Progress",
+    "url": "https://www.theeduledger.com/institutions/article/16579743/californias-blackserving-institutions-face-the-challenge-of-turning-commitment-into-action"
+  },
+  {
+    "rowIndex": 14,
+    "title": "Penn State Budget Cuts: Faculty Raise Alarm Over Declining Governance",
+    "url": "https://www.theeduledger.com/institutions/article/16579752/penn-state-faculty-cite-erosion-of-shared-governance-amid-academic-cuts"
+  },
+  {
+    "rowIndex": 15,
+    "title": "Equity in Career Paths: Why Internships Must Move Beyond Networking",
+    "url": "https://thepienews.com/internships-shouldnt-depend-on-who-you-know/"
+  },
+  {
+    "rowIndex": 16,
+    "title": "Taiwan Sets Ambitious Goal to Retain 70% of Foreign Graduates for Workforce",
+    "url": "https://thepienews.com/taiwan-wants-70-of-international-graduates-to-stay-for-work/"
+  },
+  {
+    "rowIndex": 17,
+    "title": "How Universities Can Safeguard Critical Thinking in the Age of AI",
+    "url": "https://campustechnology.com/articles/2026/12/02/higher-education-can-protect-critical-thinking-without-banning-ai.aspx"
   },
   {
     "rowIndex": 18,
-    "title": "Education Department faces management challenges from recent changes, watchdog says",
-    "url": "https://www.highereddive.com/news/education-department-faces-management-challenges-from-recent-changes-watch/875415/"
+    "title": "The Rise of Ultra-Quick Microcredentials in Modern Workforce Education",
+    "url": "https://hechingerreport.org/making-short-term-training-even-shorter-ultra-quick-credentials/"
   },
   {
     "rowIndex": 19,
-    "title": "Texas Democrats propose bills to nix state DEI ban at public colleges",
-    "url": "https://www.highereddive.com/news/texas-democrats-propose-bills-to-nix-state-dei-ban-at-public-colleges/875414/"
+    "title": "EdTech Partnerships: How Schools and Tech Companies Improve Student Outcomes",
+    "url": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents"
   },
   {
     "rowIndex": 20,
-    "title": "Former TSU President Glenda Baskin Glover Calls for Strategic Action in Fight for HBCU Funding Equity",
-    "url": "https://www.theeduledger.com/institutions/article/16542386/former-tsu-president-glenda-baskin-glover-calls-for-strategic-action-in-fight-for-hbcu-funding-equity"
+    "title": "Microsoft's K-12 AI Safety Promises: Is Built-In Protection Enough?",
+    "url": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more"
   },
   {
     "rowIndex": 21,
-    "title": "A portrait from the Upper Peninsula",
-    "url": "https://www.opencampus.org/2026/11/20/a-portrait-from-the-upper-peninsula/"
+    "title": "Human Control in EdTech: Why Educators Are Essential to AI Classrooms",
+    "url": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom"
   },
   {
     "rowIndex": 22,
-    "title": "Civics centers created to combat perceived liberal biases at Ohio universities could gain more power",
-    "url": "https://www.opencampus.org/2026/11/20/civics-centers-created-to-combat-perceived-liberal-biases-at-ohio-universities-could-gain-more-power/"
+    "title": "Elevating Virtual Collaboration: How Claude Meetings Integrates AI into Video Calls",
+    "url": "https://campustechnology.com/articles/2026/12/01/claude-meetings-brings-ai-tools-into-video-calls.aspx"
+  },
+  {
+    "rowIndex": 23,
+    "title": "What Is the Future of Higher Ed IT? Share Your 2027 Tech Predictions",
+    "url": "https://campustechnology.com/articles/2026/12/01/call-for-opinions-2027-predictions-for-higher-ed-it.aspx"
   },
   {
     "rowIndex": 24,
-    "title": "A longer Graduate route relies most on the students it appeals to least",
-    "url": "https://wonkhe.com/blogs/a-longer-graduate-route-relies-most-on-the-students-it-appeals-to-least"
+    "title": "Canada Seeks Foreign Talent Despite Permanent Residency Uncertainty",
+    "url": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent/"
   },
   {
     "rowIndex": 25,
-    "title": "England’s civic universities cannot rely on voluntarism",
-    "url": "https://wonkhe.com/blogs/englands-civic-universities-cannot-rely-on-voluntarism"
+    "title": "Open Campus Expands Community College Coverage with Veteran Journalism Hire",
+    "url": "https://www.opencampus.org/2026/12/01/open-campus-hires-veteran-editor-to-join-its-community-college-initiative/"
   },
   {
     "rowIndex": 26,
-    "title": "Justice, Education Departments Withdraw Seven Civil Rights Guidance Documents, Changing Federal Enforcement Landscape",
-    "url": "https://www.theeduledger.com/leadership-policy/article/16274700/justice-education-departments-withdraw-seven-civil-rights-guidance-documents-changing-federal-enforcement-landscape"
+    "title": "Why Forced Loan Program Changes Are Tripling Costs for Student Borrowers",
+    "url": "https://hechingerreport.org/costs-triple-for-some-student-borrowers-forced-to-switch-loan-programs/"
+  },
+  {
+    "rowIndex": 27,
+    "title": "How UNT Health Fort Worth's Food Pantry Supports Student Caregivers",
+    "url": "https://www.opencampus.org/2026/11/30/unt-health-fort-worth-food-pantry-helps-future-caregivers-care-for-their-own-families/"
   },
   {
     "rowIndex": 28,
-    "title": "Mississippi Lawmakers Revisit Whether the State Needs All Its Public Colleges",
-    "url": "https://www.theeduledger.com/institutions/article/16274671/mississippi-lawmakers-revisit-whether-the-state-needs-all-its-public-colleges"
+    "title": "College Enrollment Shifts: High-Demand Majors Thrive While Others Struggle",
+    "url": "https://hechingerreport.org/as-some-colleges-strain-for-students-others-with-hot-majors-are-bursting-at-the-seams/"
   },
   {
     "rowIndex": 29,
-    "title": "Waiting for the Next Election Won't Solve Florida's Education Challenges",
-    "url": "https://www.theeduledger.com/views/article/16274608/waiting-for-the-next-election-wont-solve-floridas-education-challenges"
+    "title": "How Outdated Spending Caps Are Worsening Arizona's Higher Ed Budget Crisis",
+    "url": "https://www.opencampus.org/2026/11/23/archaic-spending-limitations-compound-arizonas-college-financial-struggles/"
+  },
+  {
+    "rowIndex": 30,
+    "title": "Passage Expands AI Admissions Technology with Acquisition of Kira Talent",
+    "url": "https://thepienews.com/passage-acquires-kira-talent-from-ets-in-ai-admissions-push/"
+  },
+  {
+    "rowIndex": 31,
+    "title": "Global Higher Education Leaders Urge Universities to Reassess International Expansion",
+    "url": "https://thepienews.com/universities-urged-to-rethink-expansion-at-going-global-2026/"
+  },
+  {
+    "rowIndex": 32,
+    "title": "Post-SFFA Admissions Policies: How Universities Are Explaining Diversity Changes",
+    "url": "https://www.theeduledger.com/opinion/article/16542381/after-sffa-universities-must-explain-what-changed-and-why"
+  },
+  {
+    "rowIndex": 33,
+    "title": "Spotlight on Karen Davis O’Hara: Career Highlights and Key Contributions",
+    "url": "https://www.theeduledger.com/on-the-move/article/16424295/karen-davis-ohara"
+  },
+  {
+    "rowIndex": 34,
+    "title": "Is Today's Rising Youth Unemployment a Novel Crisis or Recurring Trend?",
+    "url": "https://www.fenews.co.uk/exclusive/youth-unemployment-a-generational-crisis-or-just-history-repeating-itself/"
+  },
+  {
+    "rowIndex": 35,
+    "title": "College Fraternity and Sorority Culture Faces Increasing Scrutiny: Weekly Overview",
+    "url": "https://www.highereddive.com/news/week-in-review-greek-life-under-heavy-scrutiny/875413/"
+  },
+  {
+    "rowIndex": 36,
+    "title": "Breakthrough Research Highlights Potential Antiviral Therapies for Long COVID",
+    "url": "https://www.fenews.co.uk/higher-education/study-explores-potential-antiviral-treatment-approach-for-long-covid/"
+  },
+  {
+    "rowIndex": 37,
+    "title": "Double Achievement: Twin Sisters Graduate Together at the University of Chester",
+    "url": "https://www.fenews.co.uk/higher-education/twin-sisters-celebrate-double-degree-success-at-university-of-chester/"
+  },
+  {
+    "rowIndex": 38,
+    "title": "Why Arizona Universities Are Accelerating the Transition to Spring Semester",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/11/23/arizona-universities-defer-rush-spring-semester"
+  },
+  {
+    "rowIndex": 39,
+    "title": "Tragic Discovery: Purdue University Professor and Family Found Dead",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/11/23/purdue-professor-and-family-found-dead-gunshot-wounds"
+  },
+  {
+    "rowIndex": 40,
+    "title": "Era Ends as Virginia Foxx Loses House Seat After 20 Years",
+    "url": "https://www.insidehighered.com/news/quick-takes/2026/11/23/virginia-foxx-loses-house-seat-ending-20-year-reign"
+  },
+  {
+    "rowIndex": 41,
+    "title": "Why AI in Education Must Prioritize Human Learning Experiences",
+    "url": "https://wonkhe.com/blogs/when-ai-shows-up-in-education-it-needs-to-be-in-service-to-human-learning-experiences"
+  },
+  {
+    "rowIndex": 42,
+    "title": "Why Student Learning Should Be Savored Instead of Optimized",
+    "url": "https://wonkhe.com/blogs/learning-is-something-to-be-savoured-not-optimised"
   },
   {
     "rowIndex": 43,
-    "title": "International higher education is a strategic asset for the UK – universities need to realise that potential in their places",
-    "url": "https://wonkhe.com/blogs/international-higher-education-is-a-strategic-asset-for-the-uk-universities-need-to-realise-that-potential-in-their-places"
+    "title": "Why Authenticity Is Essential for Meaningful Diversity and Representation",
+    "url": "https://www.edsurge.com/news/if-representation-matters-then-authenticity-does-too"
+  },
+  {
+    "rowIndex": 44,
+    "title": "Key Takeaways from the Overnight Debate Over EU Tuition Fees",
+    "url": "https://wonkhe.com/blogs/inside-the-overnight-row-over-eu-fees"
   },
   {
     "rowIndex": 45,
+    "title": "Watchdog Warns of Growing Management Challenges in the Education Department",
+    "url": "https://www.highereddive.com/news/education-department-faces-management-challenges-from-recent-changes-watch/875415/"
+  },
+  {
+    "rowIndex": 46,
+    "title": "Texas Lawmakers Introduce Bills to Repeal DEI Bans at Public Universities",
+    "url": "https://www.highereddive.com/news/texas-democrats-propose-bills-to-nix-state-dei-ban-at-public-colleges/875414/"
+  },
+  {
+    "rowIndex": 47,
+    "title": "Strategic Action Needed for HBCU Funding Equity, Says Former TSU President",
+    "url": "https://www.theeduledger.com/institutions/article/16542386/former-tsu-president-glenda-baskin-glover-calls-for-strategic-action-in-fight-for-hbcu-funding-equity"
+  },
+  {
+    "rowIndex": 48,
+    "title": "Stories and Life in Michigan's Upper Peninsula: A Local Portrait",
+    "url": "https://www.opencampus.org/2026/11/20/a-portrait-from-the-upper-peninsula/"
+  },
+  {
+    "rowIndex": 49,
+    "title": "Ohio University Civics Centers Combatting Liberal Bias May See Expanded Authority",
+    "url": "https://www.opencampus.org/2026/11/20/civics-centers-created-to-combat-perceived-liberal-biases-at-ohio-universities-could-gain-more-power/"
+  },
+  {
+    "rowIndex": 50,
+    "title": "EduNavigatorX.ai Debuts as Industry Founder Challenges Traditional Student Recruitment",
+    "url": "https://thepienews.com/the-chopras-founder-questions-the-agent-bazaar-as-he-unveils-edunavigatorx-ai/"
+  },
+  {
+    "rowIndex": 51,
+    "title": "How the Extended Graduate Visa Route Impacts International Student Enrollment",
+    "url": "https://wonkhe.com/blogs/a-longer-graduate-route-relies-most-on-the-students-it-appeals-to-least"
+  },
+  {
+    "rowIndex": 52,
+    "title": "Why England's Civic Universities Need Structural Support Beyond Voluntarism",
+    "url": "https://wonkhe.com/blogs/englands-civic-universities-cannot-rely-on-voluntarism"
+  },
+  {
+    "rowIndex": 53,
+    "title": "Federal Agencies Rescind Seven Civil Rights Documents, Reshaping Higher Ed Enforcement",
+    "url": "https://www.theeduledger.com/leadership-policy/article/16274700/justice-education-departments-withdraw-seven-civil-rights-guidance-documents-changing-federal-enforcement-landscape"
+  },
+  {
+    "rowIndex": 54,
+    "title": "Cybercrime Alert: Why Global Ransomware Attacks Surged 23% in Q3",
+    "url": "https://campustechnology.com/articles/2026/11/02/global-ransomware-attacks-rise-23-in-q3.aspx"
+  },
+  {
+    "rowIndex": 55,
+    "title": "Is Mississippi Preparing to Close Public Colleges? Lawmakers Reconsider Campus Funding",
+    "url": "https://www.theeduledger.com/institutions/article/16274671/mississippi-lawmakers-revisit-whether-the-state-needs-all-its-public-colleges"
+  },
+  {
+    "rowIndex": 56,
+    "title": "Why Florida’s Education Crisis Demands Immediate Action, Not Election Promises",
+    "url": "https://www.theeduledger.com/views/article/16274608/waiting-for-the-next-election-wont-solve-floridas-education-challenges"
+  },
+  {
+    "rowIndex": 57,
+    "title": "UK Expands HPI Visa Access: What Top 150 Global Graduates Need to Know",
+    "url": "https://thepienews.com/uk-to-raise-hpi-visa-cap-as-eligibility-expands-to-top-150-universities/"
+  },
+  {
+    "rowIndex": 58,
+    "title": "Are AI Investments Paying Off? Survey Reveals Shocking ROI Gap for Businesses",
+    "url": "https://campustechnology.com/articles/2026/11/02/idc-survey-finds-significant-gap-between-ai-spending-and-measurable-financial-returns.aspx"
+  },
+  {
+    "rowIndex": 59,
+    "title": "New Zealand Student Satisfaction Soars: Why Job Prospects Are Still Falling Behind",
+    "url": "https://thepienews.com/new-zealand-student-experience-hits-record-high-but-work-opportunities-lag/"
+  },
+  {
+    "rowIndex": 60,
+    "title": "How New Research Is Making Physical Education Stress-Free for Neurodivergent Students",
+    "url": "https://www.fenews.co.uk/education/study-hopes-to-help-take-the-stress-out-of-pe-lessons-for-neurodivergent-pupils/"
+  },
+  {
+    "rowIndex": 61,
+    "title": "Beyond ALN Reform: Empowering Adults with Lifelong Support and Growth",
+    "url": "https://www.fenews.co.uk/fe-voices/building-on-aln-reform-creating-opportunities-throughout-adulthood/"
+  },
+  {
+    "rowIndex": 62,
+    "title": "The Long Game of Strategic Partnerships: Key Lessons for Sustainable Success",
+    "url": "https://thepienews.com/partnership-is-a-long-game/"
+  },
+  {
+    "rowIndex": 63,
+    "title": "Innovative Higher Ed Partnerships: Transforming Public Procurement Talent Pipelines",
+    "url": "https://www.highereddive.com/spons/how-a-university-partnership-is-bringing-public-procurement-into-the-talent/872832/"
+  },
+  {
+    "rowIndex": 64,
+    "title": "Federal Regulations Update: What New Accreditation Rules Mean for Higher Education",
+    "url": "https://www.highereddive.com/news/week-in-review-new-federal-regulations-for-accreditors/873346/"
+  },
+  {
+    "rowIndex": 65,
+    "title": "Inside the Massive University Endowment Boom: How Harvard, WashU, and Stanford Grew Wealth",
+    "url": "https://www.highereddive.com/news/a-look-at-the-eye-popping-endowment-gains-at-harvard-washu-stanford-and-b/873222/"
+  },
+  {
+    "rowIndex": 66,
+    "title": "Capital City College Partners with Top London Universities to Expand Student Pathways",
+    "url": "https://www.fenews.co.uk/education/capital-city-college-launches-new-strategic-partnerships-with-birkbeck-city-st-georges-and-goldsmiths-universities/"
+  },
+  {
+    "rowIndex": 67,
+    "title": "Why Free Speech and Academic Freedom Remain Essential to Modern Political Discourse",
+    "url": "https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/11/02/academic-freedom-protects-politics"
+  },
+  {
+    "rowIndex": 68,
+    "title": "Finding Purpose: How Focus and Mission Clarity Drive Strategic Success",
+    "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/11/02/focus-and-clarity-mission"
+  },
+  {
+    "rowIndex": 69,
+    "title": "The Future of US Research Universities: What Lies Ahead?",
+    "url": "https://www.insidehighered.com/news/institutions/research-universities/2026/11/02/storied-past-and-murky-future-research"
+  },
+  {
+    "rowIndex": 70,
+    "title": "How UK Universities Can Leverage International Education for Local Growth",
+    "url": "https://wonkhe.com/blogs/international-higher-education-is-a-strategic-asset-for-the-uk-universities-need-to-realise-that-potential-in-their-places"
+  },
+  {
+    "rowIndex": 71,
+    "title": "Boosting Student AI Literacy: Why High-Stakes Learning Matters",
+    "url": "https://www.edsurge.com/news/want-students-to-think-with-ai-raise-the-stakes"
+  },
+  {
+    "rowIndex": 72,
     "title": "The Manchesterism Blueprint: Why National Devolution Demands Robust Higher Ed Public Engagement",
     "url": "https://wonkhe.com/blogs/if-manchesterism-is-going-national-universities-need-to-hold-on-to-public-engagement"
   },
   {
-    "rowIndex": 46,
+    "rowIndex": 73,
     "title": "Restructuring Fallouts: How Higher Education's Fiscal Squeeze Is Fueling a Leadership Readiness Crisis",
     "url": "https://wonkhe.com/blogs/universities-cannot-restructure-their-way-out-of-a-leadership-readiness-crisis"
   },
   {
-    "rowIndex": 47,
+    "rowIndex": 74,
     "title": "How Broken Government Promises Are Failing Students and Young Graduates Today",
     "url": "https://wonkhe.com/blogs/what-will-the-budget-have-for-students-and-graduates"
   },
   {
-    "rowIndex": 48,
+    "rowIndex": 75,
     "title": "AI ROI Is Rising: Why Poor Data and Oversight Are Still Holding Companies Back",
     "url": "https://campustechnology.com/articles/2026/10/26/organizations-report-positive-roi-on-ai-investments-yet-data-readiness-and-oversight-lag-behind.aspx"
   },
   {
-    "rowIndex": 49,
+    "rowIndex": 76,
     "title": "Inside Louisiana's $4 Billion Public College Infrastructure Crisis",
     "url": "https://www.highereddive.com/news/louisianas-public-colleges-face-4b-deferred-maintenance-backlog/872812/"
   },
   {
-    "rowIndex": 50,
+    "rowIndex": 77,
     "title": "Michigan Public Universities See Fall 2026 Enrollment Drop of 5,000+ Students",
     "url": "https://www.highereddive.com/news/michigan-public-universities-lost-over-5000-students-in-fall-2026/872805/"
   },
   {
-    "rowIndex": 51,
+    "rowIndex": 78,
     "title": "Who Is Jaclyn Albin? Key Insights and Profile",
     "url": "https://www.theeduledger.com/on-the-move/article/15836828/jaclyn-albin"
   },
   {
-    "rowIndex": 52,
+    "rowIndex": 79,
     "title": "DOJ Abandons PSLF Appeals: What It Means for Student Loan Forgiveness",
     "url": "https://www.theeduledger.com/latest-news/article/15975435/justice-department-drops-two-appeals-over-public-service-loan-forgiveness-restrictions"
   },
   {
-    "rowIndex": 53,
+    "rowIndex": 80,
     "title": "How Microsoft Is Tackling AI Agent Threats with Its Expanded Security Platform",
     "url": "https://campustechnology.com/articles/2026/10/26/microsoft-expands-ai-security-platform-to-address-security-risks-from-ai-agents.aspx"
   },
   {
-    "rowIndex": 54,
+    "rowIndex": 81,
     "title": "How Deepfake Technology Is Rewriting Truth and the Future of AI",
     "url": "https://www.theeduledger.com/opinion/article/15975377/deepfakes-and-the-future-of-ai-when-seeing-is-no-longer-believing"
   },
   {
-    "rowIndex": 55,
+    "rowIndex": 82,
     "title": "Why Pakistan and Bangladesh Escaped Visa Limits and What Lies Ahead",
     "url": "https://thepienews.com/too-big-to-brake-why-bangladesh-and-pakistan-escaped-the-visa-brake-and-what-comes-next/"
   },
   {
-    "rowIndex": 56,
+    "rowIndex": 83,
     "title": "The 3 Major Employment Challenges Facing International Students Today",
     "url": "https://thepienews.com/english-ai-and-employability-the-triple-test-facing-international-students/"
   },
   {
-    "rowIndex": 57,
+    "rowIndex": 84,
     "title": "Navigating the Career Readiness Disconnect: Why Skills Matter Most for Graduates",
     "url": "https://thepienews.com/grads-face-career-readiness-disconnect-as-skills-take-centre-stage/"
   },
   {
-    "rowIndex": 58,
+    "rowIndex": 85,
     "title": "Sophos Unveils New Security Tool to Combat Unregulated Shadow AI",
     "url": "https://campustechnology.com/articles/2026/10/26/sophos-launches-tool-to-defend-against-shadow-ai.aspx"
   },
   {
-    "rowIndex": 59,
+    "rowIndex": 86,
     "title": "Critical Workforce Skills Every Young Professional Needs to Succeed Today",
     "url": "https://www.fenews.co.uk/skills/young-workers-need-new-skills-for-a-new-age/"
   },
   {
-    "rowIndex": 60,
+    "rowIndex": 87,
     "title": "Are 30 Extra Academic Credits Worth the Investment?",
     "url": "https://www.insidehighered.com/opinion/letters/2026/10/26/what-exactly-do-extra-30-credits-buy-us"
   },
   {
-    "rowIndex": 61,
+    "rowIndex": 88,
     "title": "New Global University Partnership Expands International Research Collaboration",
     "url": "https://www.fenews.co.uk/higher-education/international-partnership-agreement-signed-with-global-university-to-strengthen-research-collaboration/"
   },
   {
-    "rowIndex": 62,
+    "rowIndex": 89,
     "title": "Audit Reveals Major Flaws in Educational AI Research Studies",
     "url": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/"
   },
   {
-    "rowIndex": 63,
+    "rowIndex": 90,
     "title": "5 University of Derby Academics Named to Global Top Scientists List",
     "url": "https://www.fenews.co.uk/higher-education/five-derby-academics-added-to-list-of-the-worlds-leading-scientists/"
   },
   {
-    "rowIndex": 64,
+    "rowIndex": 91,
     "title": "Landmark Approval: New Accrediting Body Grants First University License",
     "url": "https://www.highereddive.com/news/week-in-review-new-accreditor-grants-approval-to-first-university/833892/"
   },
   {
-    "rowIndex": 65,
+    "rowIndex": 92,
     "title": "Studying Beyoncé: Inside USC Marshall's Innovative New MBA Curriculum",
     "url": "https://www.insidehighered.com/opinion/columns/resident-scholar/2026/10/26/mondays-beyonce-my-new-usc-marshall-mba-course"
   },
   {
-    "rowIndex": 66,
+    "rowIndex": 93,
     "title": "US Department of Defense Wraps Up Successful Foreign Partnership Audit",
     "url": "https://www.insidehighered.com/news/global/us-colleges-world/2026/10/26/dod-declares-foreign-partnerships-audit-success"
   },
   {
-    "rowIndex": 67,
+    "rowIndex": 94,
     "title": "What Schools Must Do Before Halting Artificial Intelligence Use",
     "url": "https://edsurge.com/news/pause-ai-in-schools-but-not-before-you-do-this-first"
   },
   {
-    "rowIndex": 69,
+    "rowIndex": 96,
     "title": "UK Universities Confront Disability Support Deficits as Regulator Prepares Stricter Inclusion Standards",
     "url": "https://wonkhe.com/blogs/meeting-expectations-on-disability-inclusion"
   },
   {
-    "rowIndex": 70,
+    "rowIndex": 97,
     "title": "OfS Tightens Grip on English Higher Education Quality with Hardline TEF Overhaul",
     "url": "https://wonkhe.com/blogs/ofs-wants-to-intervene-more-strongly-on-quality-can-it-intervene-more-intelligently"
   },
   {
-    "rowIndex": 71,
+    "rowIndex": 98,
     "title": "Regulatory Paradox: How the Teaching Excellence Framework Silences Student Voice and Compounds Campus Fiscal Strain",
     "url": "https://wonkhe.com/blogs/who-would-dare-to-tell-the-truth-about-the-tef"
   },
   {
-    "rowIndex": 72,
+    "rowIndex": 99,
     "title": "Michael J. States",
     "url": "https://www.theeduledger.com/on-the-move/article/15836884/michael-j-states"
   },
   {
-    "rowIndex": 85,
+    "rowIndex": 112,
     "title": "Higher Education Must Learn from the Music Industry's Digital Collapse as AI Commoditizes Knowledge",
     "url": "https://wonkhe.com/blogs/what-can-the-higher-education-sector-learn-from-the-music-industry-about-ai"
   },
   {
-    "rowIndex": 86,
+    "rowIndex": 113,
     "title": "Beyond the Headline: Why Higher Education Partnerships Require Deep Structural Governance Reform",
     "url": "https://wonkhe.com/blogs/the-conditions-for-good-collaboration-wont-create-themselves"
   },
   {
-    "rowIndex": 87,
+    "rowIndex": 114,
     "title": "From New Hall to Murray Edwards: How One Foundation Broke Cambridge’s Historic Gender Barrier",
     "url": "https://wonkhe.com/blogs/higher-education-postcard-murray-edwards-college"
   },
   {
-    "rowIndex": 94,
+    "rowIndex": 121,
     "title": "UK Universities to Welcome 40 Refugee Scholars by 2027 via New Academic Pathway",
     "url": "https://thepienews.com/refugee-student-route-aims-to-bring-40-students-to-uk-universities-in-2027/"
   },
   {
-    "rowIndex": 95,
+    "rowIndex": 122,
     "title": "How Sunderland University and Bloomsbury Publishing Are Empowering the Next Generation of Creative Writers",
     "url": "https://www.fenews.co.uk/higher-education/the-write-steps-university-of-sunderland-and-bloomsbury-publishing-inspire-future-creatives/"
   },
   {
-    "rowIndex": 96,
+    "rowIndex": 123,
     "title": "Why Student Perfectionism Is Linked to Higher Rates of Anxiety and Depression",
     "url": "https://www.fenews.co.uk/higher-education/perfectionist-students-are-more-likely-to-develop-depression-and-anxiety/"
   },
   {
-    "rowIndex": 97,
+    "rowIndex": 124,
     "title": "London Interdisciplinary School Partners with emlyon Business School for UK Campus Expansion",
     "url": "https://www.fenews.co.uk/higher-education/london-interdisciplinary-school-joins-emlyon-as-the-french-institution-expands-its-presence-in-london/"
   },
   {
-    "rowIndex": 98,
+    "rowIndex": 125,
     "title": "Efekta Scales Rwanda English Language Program to Train Over 90,000 Educators",
     "url": "https://thepienews.com/efekta-expands-rwanda-elt-program-training-over-90k-teachers/"
   },
   {
-    "rowIndex": 99,
+    "rowIndex": 126,
     "title": "Why Undergraduate Certificates Face the Greatest Threat Under New Gainful Employment Rules",
     "url": "https://www.highereddive.com/news/undergraduate-certificates-are-most-at-risk-of-failing-new-earnings-test/833660/"
   },
   {
-    "rowIndex": 100,
+    "rowIndex": 127,
     "title": "Survey Finds Nearly 50% of Businesses Experience Unplanned Autonomous AI Agent Behavior",
     "url": "https://campustechnology.com/articles/2026/10/21/unexpected-ai-agent-activity-reported-by-nearly-half-of-organizations-in-recent-survey.aspx"
   },
   {
-    "rowIndex": 101,
+    "rowIndex": 128,
     "title": "How Hackers Are Weaponizing Everyday Workplace Software",
     "url": "https://campustechnology.com/articles/2026/10/21/cyber-attacks-increasingly-exploit-trusted-workplace-tools.aspx"
   },
   {
-    "rowIndex": 102,
+    "rowIndex": 129,
     "title": "Do Company-Issued Credentials Really Pay Off for Workers?",
     "url": "https://hechingerreport.org/companies-invent-credentials-without-proof-they-pay-off/"
   },
   {
-    "rowIndex": 103,
+    "rowIndex": 130,
     "title": "How Artificial Intelligence Is Changing How Schools Reward Top Students",
     "url": "https://edsurge.com/news/how-ai-is-breaking-the-way-we-reward-high-achieving-students"
   },
   {
-    "rowIndex": 104,
+    "rowIndex": 131,
     "title": "What Lies Ahead for School Tutoring Programs as Relief Funding Ends",
     "url": "https://edsurge.com/news/what-happens-to-high-impact-tutoring-when-the-pandemic-money-is-gone"
   },
   {
-    "rowIndex": 105,
+    "rowIndex": 132,
     "title": "Universities Face Growing Calls to Overhaul Faith Provisions as Religious Student Demographics Rise",
     "url": "https://wonkhe.com/blogs/students-of-faith-need-more-than-a-prayer-room"
   },
   {
-    "rowIndex": 106,
+    "rowIndex": 133,
     "title": "Devolution Demands a New Metric: Why Universities Must Measure Talent Circulation Over Whitehall Compliance",
     "url": "https://wonkhe.com/blogs/understanding-universities-from-the-perspective-of-place"
   },
   {
-    "rowIndex": 107,
+    "rowIndex": 134,
     "title": "Wales Unveils Benchmarked Tertiary Quality Framework in Divergence from English Regulatory Model",
     "url": "https://wonkhe.com/blogs/wales-picks-benchmarks-over-bright-lines-to-judge-tertiary-quality"
   },
   {
-    "rowIndex": 124,
+    "rowIndex": 151,
     "title": "Redefining the Degree: UK Higher Education Pivots Toward a Lifelong Subscription Model",
     "url": "https://wonkhe.com/blogs/universities-should-stop-selling-degrees-and-start-building-lifelong-relationships"
   },
   {
-    "rowIndex": 125,
+    "rowIndex": 152,
     "title": "Universities Face Scrutiny Over Failure to Shield LGBTQ+ Researchers from Escalating Public Backlash",
     "url": "https://wonkhe.com/blogs/universities-cant-leave-lgbtq-researchers-to-manage-the-backlash-alone"
   },
   {
-    "rowIndex": 130,
+    "rowIndex": 157,
     "title": "Cornell Sexual Assault Fallout Sparks Sector-Wide Reckoning Over Administrative Demands on Survivors",
     "url": "https://www.theeduledger.com/campus-climate/article/15837791/if-we-really-care-about-survivors-we-need-to-stop-asking-so-much-of-them"
   },
   {
-    "rowIndex": 143,
+    "rowIndex": 170,
     "title": "University Boards Must Pivot From Five-Year Blueprints to Strategic Capability as Sector Pressures Mount",
     "url": "https://wonkhe.com/blogs/boards-cant-predict-the-future-but-they-can-make-sure-their-institution-is-ready-for-it"
   },
   {
-    "rowIndex": 164,
+    "rowIndex": 191,
     "title": "Rethinking Graduate Outcomes: Policy Experts Urge Shift from Immediate Metrics to Lifelong Employability",
     "url": "https://wonkhe.com/blogs/what-counts-as-a-graduate-outcome-when-the-labour-market-is-changing"
   },
   {
-    "rowIndex": 166,
+    "rowIndex": 193,
     "title": "Preserving Academic Sanctuary: How the Warburg Institute's Historic Rescue Shapes Modern Higher Ed Governance",
     "url": "https://wonkhe.com/blogs/higher-education-postcard-the-warburg-institute"
   },
   {
-    "rowIndex": 167,
+    "rowIndex": 194,
     "title": "UK Universities Face Dual Pressure as Innovation Mandates Clash with Institutional Governance Realities",
     "url": "https://wonkhe.com/blogs/podcast-innovation-nation-emerging-leaders-graduate-recruitment"
   },
   {
-    "rowIndex": 177,
+    "rowIndex": 204,
     "title": "College Alternatives: Best Career Paths and Options Beyond a Degree",
     "url": "https://wonkhe.com/blogs/if-not-university-then-what"
   },
   {
-    "rowIndex": 178,
+    "rowIndex": 205,
     "title": "Everything You Need to Know About Bishane Whitmore",
     "url": "https://www.theeduledger.com/on-the-move/article/15837527/bishane-whitmore"
   },
   {
-    "rowIndex": 179,
+    "rowIndex": 206,
     "title": "Minnesota State Redirects Community College Funding to Support Struggling Universities",
     "url": "https://www.opencampus.org/2026/10/15/tough-medicine-minnesota-state-approves-plan-to-use-community-college-funds-to-help-struggling-universities/"
   },
   {
-    "rowIndex": 180,
+    "rowIndex": 207,
     "title": "Australia Higher Education Reports 5% Decline in International Student Enrollment",
     "url": "https://thepienews.com/overseas-student-commencements-fall-5-in-australian-higher-education/"
   },
   {
-    "rowIndex": 181,
+    "rowIndex": 208,
     "title": "Transforming Study Abroad Opportunities for Nursing Students in Japan",
     "url": "https://thepienews.com/small-steps-bigger-possibilities-rethinking-study-abroad-for-japanese-nursing-students/"
   },
   {
-    "rowIndex": 182,
+    "rowIndex": 209,
     "title": "Global University Graduates Inject $1.7 Trillion into Host Country Economies",
     "url": "https://thepienews.com/international-graduates-deliver-1-7tn-lifetime-boost-to-host-economies/"
   },
   {
-    "rowIndex": 183,
+    "rowIndex": 210,
     "title": "Strategic Tactics University Admissions Teams Are Using for the Coming Year",
     "url": "https://www.highereddive.com/news/how-admissions-officials-are-navigating-the-academic-year-ahead/833007/"
   }

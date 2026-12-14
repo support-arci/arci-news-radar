@@ -35,6 +35,7 @@ extracted_at = datetime.now(timezone.utc).isoformat()
 recent_articles = []
 
 MAX_ARTICLES_PER_SOURCE = 3
+MAX_CELL_CHARS = 45000  # Google Sheets hard limit is 50,000 chars per cell
 
 def clean_text(raw_html):
     if not raw_html:
@@ -151,6 +152,13 @@ def get_article_details(url, entry, source_name):
         if feed_body:
             description_long = feed_body
 
+    # Cap scraped body text at 15,000 chars (ample context for Gemini, safe for Sheets)
+    if len(description_long) > 15000:
+        description_long = description_long[:15000].rsplit(" ", 1)[0] + "..."
+
+    if len(subtitle) > 1000:
+        subtitle = subtitle[:1000].rsplit(" ", 1)[0] + "..."
+
     return description_long, subtitle, image_url
 
 
@@ -222,11 +230,15 @@ new_unique_articles = [art for art in recent_articles if art[5] not in existing_
 if new_unique_articles:
     combined = new_unique_articles + existing_rows
     
-    # Pad all rows to strictly 14 columns so gspread writes a perfect rectangle
+    # Pad all rows to strictly 14 columns & enforce Google Sheets 50k char cell limit
     combined_padded = []
     for r in combined:
         pad = r + [""] * (14 - len(r))
-        combined_padded.append(pad[:14])
+        sanitized_row = [
+            (val[:MAX_CELL_CHARS] if isinstance(val, str) and len(val) > MAX_CELL_CHARS else val)
+            for val in pad[:14]
+        ]
+        combined_padded.append(sanitized_row)
     
     worksheet.update(values=combined_padded, range_name="A2")
     print(f"Successfully updated A2:N with {len(new_unique_articles)} new articles. Total archive size: {len(combined_padded)}")
